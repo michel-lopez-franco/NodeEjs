@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Node.js</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="chat">
+        <header class="encabezado">
+            <div class="titulo">
+                <h1>Chat Node.js</h1>
+                <p>Mensajes en tiempo real con Socket.IO</p>
+            </div>
+            <span id="estado" class="estado">Conectando…</span>
+        </header>
+
+        <div id="mensajes" class="mensajes">
+            <p class="vacio" id="vacio">Aún no hay mensajes. ¡Escribe el primero!</p>
+        </div>
+
+        <form id="formulario" class="formulario" autocomplete="off">
+            <input type="text" id="mensaje" placeholder="Escribe un mensaje…" maxlength="500">
+            <button type="submit">Enviar</button>
+        </form>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
