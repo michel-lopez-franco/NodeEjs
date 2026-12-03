@@ -1,12 +1,39 @@
+﻿# 8_auth
 
-npm init -y
+Ejemplo de **autenticación con sesiones** en Express: formulario de login con vistas **EJS**, sesiones de usuario y contraseñas protegidas con hash.
 
+## Requisitos
 
-npm install express pbkdf2-password express-session
+- Node.js (LTS recomendado)
+- npm
 
-npm install ejs
+## Instalación y ejecución
 
+```bash
+cd 8_auth
+npm install
+node index.js
+```
 
-# Nota:
+Abre en el navegador la dirección que muestre la consola (normalmente `http://localhost:3000`) y accede a la página de login.
 
-- .ejs (Embedded JavaScript): Son archivos de plantillas para generar HTML dinámico en el servidor. Permiten mezclar código JavaScript con HTML para mostrar datos, crear formularios, listas, etc. Se usan con motores de vistas como EJS en Express.
+## Estructura
+
+```
+8_auth/
+├── index.js         # Servidor, sesiones y rutas
+├── package.json
+└── views/
+    ├── head.ejs     # Encabezado compartido
+    ├── foot.ejs     # Pie compartido
+    └── login.ejs    # Formulario de inicio de sesión
+```
+
+## Dependencias
+
+| Paquete | Uso |
+| --- | --- |
+| `express` | Servidor y enrutamiento |
+| `ejs` | Motor de plantillas para las vistas |
+| `express-session` | Manejo de sesiones de usuario |
+| `pbkdf2-password` | Generación y verificación de hash de contraseñas |

@@ -1,24 +1,40 @@
-npm init -y
+﻿# 4_BasicRouting
 
-npm install express 
+Ejemplo de **enrutamiento básico con Express**: definición de rutas y respuestas a distintas peticiones HTTP.
 
-node --watch index.js 
+## Requisitos
 
-npm i -D nodemon
+- Node.js (LTS recomendado)
+- npm
 
+## Instalación y ejecución
 
-# Peticion Post
-curl -X POST http://localhost:3000 \
-  -H "Content-Type: application/json" \
-  -d '{"a": 123, "b": 456}'
+```bash
+cd 4_BasicRouting
+npm install
+node index.js
+```
 
+Abre en el navegador la dirección que muestre la consola (normalmente `http://localhost:3000`).
 
-  # Peticion Put
-  curl -X PUT http://localhost:3000/user \
-    -H "Content-Type: application/json" \
-    -d '{"a": 789, "b": 101}'
+Para que el servidor se reinicie solo al guardar cambios, usa `nodemon` (incluido como dependencia de desarrollo):
 
-  # Peticion Delete
-  curl -X DELETE http://localhost:3000/user
+```bash
+npx nodemon index.js
+```
 
-  curl -X DELETE http://localhost:3000/user/123
+## Estructura
+
+```
+4_BasicRouting/
+├── index.js         # Servidor y definición de rutas
+├── package.json
+└── package-lock.json
+```
+
+## Dependencias
+
+| Paquete | Uso |
+| --- | --- |
+| `express` | Servidor y enrutamiento |
+| `nodemon` (dev) | Reinicio automático durante el desarrollo |

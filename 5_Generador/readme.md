@@ -1,32 +1,49 @@
+﻿# 5_Generador
 
-# Ejecutar
+Proyecto creado con el **generador de aplicaciones de Express** (`express-generator`). Incluye la estructura base de una aplicación web con rutas separadas, vistas **Jade** y archivos estáticos.
+
+## Requisitos
+
+- Node.js (LTS recomendado)
+- npm
+
+## Instalación y ejecución
 
 ```bash
+cd 5_Generador
+npm install
 npm start
 ```
 
-# Generador
+`npm start` ejecuta `node ./bin/www`. Abre en el navegador la dirección que muestre la consola (normalmente `http://localhost:3000`).
 
-Este proyecto es un ejemplo típico de una aplicación web construida con **Express** y **Jade** (ahora llamado **Pug**) como motor de vistas. El objetivo principal es mostrar cómo generar páginas web dinámicas usando rutas, vistas y middlewares en Express.
+## Estructura
 
-## Características y objetivos
+```
+5_Generador/
+├── app.js               # Configuración de la aplicación Express
+├── bin/
+│   └── www              # Punto de entrada: levanta el servidor HTTP
+├── public/
+│   └── stylesheets/
+│       └── style.css    # Estilos
+├── routes/
+│   ├── index.js         # Ruta principal
+│   └── users.js         # Ruta de usuarios
+├── views/
+│   ├── layout.jade      # Plantilla base
+│   ├── index.jade       # Vista principal
+│   └── error.jade       # Vista de error
+└── package.json
+```
 
-- Demuestra la estructura básica de un proyecto Express generado con el comando `express-generator`.
-- Incluye rutas para manejar diferentes URLs (`/` y `/users`).
-- Utiliza Jade para renderizar vistas dinámicas.
-- Muestra cómo organizar archivos en carpetas como `routes`, `views` y `public`.
-- Incluye manejo de errores y middlewares comunes (`logger`, `cookie-parser`, etc.).
+## Dependencias
 
----
-
-En resumen, el objetivo es enseñarte cómo crear y estructurar una aplicación web profesional con Express, facilitando la generación de contenido dinámico y la organización del código.
-
-
-# Pug
-Pug es un motor de plantillas que genera HTML dinámico a partir de archivos con una sintaxis concisa y basada en sangría.
-
-https://medium.com/@aarnlpezsosa/usando-pug-js-en-express-deeb3aa26920
-
-Si bien es posible crear vistas atractivas con plantillas HTML estáticas, no es posible nutrirlas con datos del servidor .
-
-https://auth0.com/blog/create-a-simple-and-stylish-node-express-app/
+| Paquete | Uso |
+| --- | --- |
+| `express` | Servidor y enrutamiento |
+| `jade` | Motor de plantillas para las vistas |
+| `morgan` | Registro de peticiones HTTP en consola |
+| `cookie-parser` | Lectura de cookies |
+| `http-errors` | Creación de errores HTTP |
+| `debug` | Mensajes de depuración |
